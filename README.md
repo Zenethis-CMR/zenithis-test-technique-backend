@@ -1,4 +1,4 @@
-````markdown
+
 # Zenithis – Backend Technical Test
 
 Welcome to the **Zenithis Backend Technical Test**.  
@@ -128,4 +128,4 @@ At the end of the test, you must provide a **Google Doc** containing:
 We wish you the best for this technical test.
 The Zenithis Recruitment Team
 
-```
+
